@@ -1,0 +1,21 @@
+{
+  "display_name": "Rust, test, mockall",
+  "image_name": "jwgrenning/wingman-build-rust",
+  "filename_extension": [".rs"],
+  "tab_size": 4,
+  "visible_filenames": [
+    "src/lib.rs",
+    "tests/lib_tests.rs",
+    "Cargo.toml",
+    "cyber-dojo.sh"
+  ],
+  "highlight_filenames": [
+    "src/lib.rs",
+    "tests/lib_tests.rs"
+  ],
+  "rag_lambda": "red_amber_green.rb",
+  "progress_regexs": [
+    "test result: FAILED",
+    "test result: ok\\."
+  ]
+}

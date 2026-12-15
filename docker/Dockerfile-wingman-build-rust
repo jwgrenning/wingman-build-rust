@@ -1,0 +1,15 @@
+# Floating alpine tag, so a rebuild picks up the newest stable Rust.
+FROM rust:alpine
+LABEL maintainer=james@wingman-sw.com
+
+RUN apk add --no-cache bash
+
+COPY install.sh .
+RUN chmod +x ./install.sh && ./install.sh && rm ./install.sh
+
+COPY red_amber_green.rb /usr/local/bin/red_amber_green.rb
+COPY tdd-build.sh /wingman/tdd-build.sh
+RUN chmod +x /wingman/tdd-build.sh
+
+ENV TDD_BUILD=/wingman/tdd-build.sh
+ENV PATH=/usr/local/cargo/bin:${PATH}

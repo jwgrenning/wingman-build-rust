@@ -1,0 +1,13 @@
+[package]
+name = "hiker"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+mockall = "*"
+
+[features]
+strict = []
+
+[profile.test]
+debug = 0
